@@ -26,24 +26,24 @@ workbox.clientsClaim();
  */
 self.__precacheManifest = [
   {
-    "url": "webpack-runtime-130bc09f22e68a03b788.js"
+    "url": "webpack-runtime-c2e214a370f231e2dec5.js"
   },
   {
     "url": "framework-bffd5d4149f2e1f87d69.js"
   },
   {
-    "url": "app-aad306ccbc5af88c3ca9.js"
+    "url": "app-3a645200e6b8bd9c1ef8.js"
   },
   {
     "url": "component---node-modules-gatsby-plugin-offline-app-shell-js-1fd8ed1d28b338f90d49.js"
   },
   {
     "url": "offline-plugin-app-shell-fallback/index.html",
-    "revision": "72e84f0a1705a17eaf0eaa27a84ea37f"
+    "revision": "6204fbd1175854188894c0201cd22704"
   },
   {
     "url": "manifest.webmanifest",
-    "revision": "cb0ef89c76c94edaf5a473f2443321e6"
+    "revision": "88db37d67af3771036881f6e6212cb6f"
   }
 ].concat(self.__precacheManifest || []);
 workbox.precaching.suppressWarnings();
@@ -67,7 +67,7 @@ const navigationRoute = new NavigationRoute(async ({ event }) => {
   // Check for resources + the app bundle
   // The latter may not exist if the SW is updating to a new version
   const resources = await idbKeyval.get(`resources:${pathname}`)
-  if (!resources || !(await caches.match(`/app-aad306ccbc5af88c3ca9.js`))) {
+  if (!resources || !(await caches.match(`/app-3a645200e6b8bd9c1ef8.js`))) {
     return await fetch(event.request)
   }
 
